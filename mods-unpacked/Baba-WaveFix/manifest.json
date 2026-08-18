@@ -1,0 +1,30 @@
+{
+	"dependencies": [],
+	"description": "Meow :3\nFixes the waveform visuals to match the audio :3",
+	"extra": {
+		"godot": {
+			"authors": [
+				"Baba"
+			],
+			"compatible_game_version": [
+				"0.5.2"
+			],
+			"compatible_mod_loader_version": [
+				"7.0.0"
+			],
+			"config_schema": {
+
+			},
+			"description_rich": "",
+			"image": null,
+			"incompatibilities": [],
+			"load_before": [],
+			"optional_dependencies": [],
+			"tags": []
+		}
+	},
+	"name": "WaveFix",
+	"namespace": "Baba",
+	"version_number": "0.0.1",
+	"website_url": "https://baba.pet"
+}

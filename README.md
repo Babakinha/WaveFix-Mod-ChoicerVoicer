@@ -6,7 +6,7 @@ where before it could drift off, and appear off sync, now its re-rendered after 
 Here is how to install the mod and mod loader, these steps should apply for both windows and linux.  
   
 ## 1. Download the mod loader
-Download and extract the godot mod loader from _[here]([https://github.com/GodotModding/godot-mod-loader/archive/refs/heads/4.x-dev.zip](https://github.com/Babakinha/WaveFix-Mod-ChoicerVoicer/releases/download/v0.0.1/gml.zip))_  
+Download and extract the godot mod loader from _[here](https://github.com/Babakinha/WaveFix-Mod-ChoicerVoicer/releases/download/v0.0.1/gml.zip)_  
 Put the `addons` folder next to the game's `.exe` _(or .x86_64 on linux)_
 
 ## 2. Install the mod loader
